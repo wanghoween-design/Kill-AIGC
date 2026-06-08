@@ -33,14 +33,14 @@
 
 ```bash
 # 克隆到Claude Code的skills目录
-git clone https://github.com/wanghoween/kill-AIGC.git ~/.claude/skills/kill-AIGC
+git clone https://github.com/wanghoween/Kill-AIGC.git ~/.claude/skills/kill-AIGC
 ```
 
 ### 方法二：项目级安装
 
 ```bash
 # 克隆到当前项目的.claude/skills目录
-git clone https://github.com/wanghoween/kill-AIGC.git .claude/skills/kill-AIGC
+git clone https://github.com/wanghoween/Kill-AIGC.git .claude/skills/kill-AIGC
 ```
 
 ### 方法三：手动复制
